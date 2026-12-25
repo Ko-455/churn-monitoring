@@ -1,0 +1,16 @@
+.venv/
+venv/
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.env
+.env.*
+*.log
+*.csv
+*.exe
+*.zip
+prombin/
+catboost_info/
+data/
+.DS_Store
+Thumbs.db

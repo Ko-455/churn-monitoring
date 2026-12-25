@@ -1,0 +1,45 @@
+{
+  "params": {
+    "normal": 0.618905472636816,
+    "low": 0.319672131147541,
+    "threshold": 0.5507722007722008
+  },
+  "events": [
+    {
+      "stage": "Контроль",
+      "seconds": 5.5,
+      "f1": 0.618905472636816,
+      "threshold": 0.5507722007722008,
+      "state": "inactive",
+      "rule": "ChurnF1Low",
+      "health": "ok"
+    },
+    {
+      "stage": "Дрифт",
+      "seconds": 7.33,
+      "f1": 0.319672131147541,
+      "threshold": 0.5507722007722008,
+      "state": "pending",
+      "rule": "ChurnF1Low",
+      "health": "ok"
+    },
+    {
+      "stage": "Дрифт сохраняется",
+      "seconds": 12.41,
+      "f1": 0.319672131147541,
+      "threshold": 0.5507722007722008,
+      "state": "firing",
+      "rule": "ChurnF1Low",
+      "health": "ok"
+    },
+    {
+      "stage": "Возврат контроля",
+      "seconds": 14.44,
+      "f1": 0.618905472636816,
+      "threshold": 0.5507722007722008,
+      "state": "inactive",
+      "rule": "ChurnF1Low",
+      "health": "ok"
+    }
+  ]
+}

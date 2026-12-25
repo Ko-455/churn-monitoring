@@ -1,0 +1,11 @@
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.17.0
+scikit-learn==1.6.1
+catboost==1.2.8
+pydantic==2.11.10
+evidently==0.6.7
+matplotlib==3.10.8
+requests==2.32.5
+prometheus-client==0.22.1
+ipykernel
